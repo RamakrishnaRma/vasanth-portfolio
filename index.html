@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vasanthabharathi T — Service Record</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- grain / texture overlay -->
+<div class="grain"></div>
+
+<!-- progress bar -->
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <span class="nav-mark">VB·T</span>
+    <ul class="nav-links">
+      <li><a href="#about">Profile</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="hero">
+  <div class="hero-map"></div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow" data-reveal>SERVICE RECORD · TRICHY, TAMIL NADU</p>
+    <h1 class="hero-name" data-reveal>
+      <span class="line">Vasanthabharathi</span>
+      <span class="line hero-surname">T.</span>
+    </h1>
+    <p class="hero-role" data-reveal>History Graduate — NCC Cadet — Fresher</p>
+    <p class="hero-desc" data-reveal>
+      Selected for the 2026 Republic Day Camp. Trained in discipline and leadership
+      through the NCC, grounded in the past through a History degree, and ready
+      to put both to work in a first professional role.
+    </p>
+    <div class="hero-actions" data-reveal>
+      <a href="#contact" class="btn btn-solid">Get in touch</a>
+      <a href="#education" class="btn btn-ghost">View record</a>
+    </div>
+  </div>
+
+  <div class="hero-insignia">
+    <svg viewBox="0 0 200 200" class="compass" id="compass" aria-hidden="true">
+      <circle cx="100" cy="100" r="94" class="compass-ring"/>
+      <g class="compass-ticks"></g>
+      <g class="compass-needle">
+        <polygon points="100,30 108,100 100,110 92,100" class="needle-north"/>
+        <polygon points="100,170 108,100 100,90 92,100" class="needle-south"/>
+      </g>
+      <text x="100" y="20" class="compass-label">N</text>
+      <text x="100" y="188" class="compass-label">S</text>
+      <text x="12" y="104" class="compass-label">W</text>
+      <text x="188" y="104" class="compass-label">E</text>
+    </svg>
+
+    <div class="portrait-frame">
+      <img src="photo.jpg" alt="Portrait of Vasanthabharathi T" class="portrait-img">
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</header>
+
+<main>
+
+<!-- ============ ABOUT / PROFILE ============ -->
+<section class="section profile" id="about">
+  <div class="section-head" data-reveal>
+    <span class="tag">01 — Field Notes</span>
+    <h2>Profile</h2>
+  </div>
+  <div class="profile-grid">
+    <p class="profile-text" data-reveal>
+      A motivated and enthusiastic <strong>History graduate</strong> with a genuine
+      interest in learning and personal growth. As an active <strong>NCC cadet</strong>,
+      I was selected for the <strong>2026 Republic Day Camp (RDC)</strong> — a mark of
+      discipline, leadership, teamwork and commitment carried well beyond the parade
+      ground. I bring solid computer skills across Microsoft Word, Excel and
+      PowerPoint, along with English typewriting, and I learn new tools quickly.
+      Now looking to begin my career and contribute honestly to the growth of a
+      reputed organisation.
+    </p>
+    <dl class="profile-stats" data-reveal>
+      <div class="stat">
+        <dt>Status</dt>
+        <dd>2026 RDC Selectee</dd>
+      </div>
+      <div class="stat">
+        <dt>Base</dt>
+        <dd>Trichy, Tamil Nadu</dd>
+      </div>
+      <div class="stat">
+        <dt>Languages</dt>
+        <dd>Tamil · English</dd>
+      </div>
+      <div class="stat">
+        <dt>Standing</dt>
+        <dd>Fresher — open to opportunities</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ EDUCATION TIMELINE ============ -->
+<section class="section timeline-section" id="education">
+  <div class="section-head" data-reveal>
+    <span class="tag">02 — Record of Service</span>
+    <h2>Education</h2>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-track"><div class="timeline-track-fill" id="timelineFill"></div></div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="timeline-years">2023 – 2026</span>
+        <h3>B.A. History</h3>
+        <p>Alagappa Government Arts College, Karaikudi</p>
+        <p class="timeline-sub">Affiliated to Alagappa University</p>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <span class="timeline-years">2022 – 2023</span>
+        <h3>Higher Secondary — Accounts Group</h3>
+        <p>Government Boys Hr. Sec. School, Karikali</p>
+        <p class="timeline-sub">Result: 495 / 600 — 82.5%</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section skills-section" id="skills">
+  <div class="section-head" data-reveal>
+    <span class="tag">03 — Kit &amp; Training</span>
+    <h2>Skills</h2>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skills-col" data-reveal>
+      <h3 class="skills-col-title">Technical</h3>
+      <ul class="skill-bars">
+        <li class="skill-bar" data-level="88">
+          <div class="skill-bar-top"><span>Microsoft Excel</span><em>88%</em></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+        </li>
+        <li class="skill-bar" data-level="90">
+          <div class="skill-bar-top"><span>Microsoft Word</span><em>90%</em></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+        </li>
+        <li class="skill-bar" data-level="85">
+          <div class="skill-bar-top"><span>Microsoft PowerPoint</span><em>85%</em></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+        </li>
+        <li class="skill-bar" data-level="80">
+          <div class="skill-bar-top"><span>English Typewriting</span><em>80%</em></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="skills-col" data-reveal>
+      <h3 class="skills-col-title">Soft Skills</h3>
+      <div class="chip-cloud">
+        <span class="chip">Leadership &amp; Team Coordination</span>
+        <span class="chip">Event Management</span>
+        <span class="chip">Time Management</span>
+        <span class="chip">Effective Communication</span>
+        <span class="chip">Analytical Thinking</span>
+        <span class="chip">Quick Learning Ability</span>
+        <span class="chip">Problem-Solving</span>
+        <span class="chip">Critical Thinking</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATES ============ -->
+<section class="section certs-section" id="certificates">
+  <div class="section-head" data-reveal>
+    <span class="tag">04 — Commendations</span>
+    <h2>Certificates</h2>
+  </div>
+
+  <div class="cert-grid">
+    <div class="cert-card" data-reveal>
+      <div class="cert-stamp">NCC</div>
+      <h3>National Cadet Corps</h3>
+      <p>Selected cadet, 2026 Republic Day Camp (RDC) — discipline, drill &amp; leadership training.</p>
+    </div>
+    <div class="cert-card" data-reveal>
+      <div class="cert-stamp">TYPE</div>
+      <h3>English Typewriting</h3>
+      <p>Certified proficiency in English typing for administrative and office work.</p>
+    </div>
+    <div class="cert-card" data-reveal>
+      <div class="cert-stamp">SPRT</div>
+      <h3>Sports</h3>
+      <p>Active participation, teamwork and competitive spirit built through sports.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact-section" id="contact">
+  <div class="contact-inner" data-reveal>
+    <span class="tag">05 — Report In</span>
+    <h2>Let's talk</h2>
+    <p>Open to entry-level roles where discipline, quick learning and steady
+      communication are valued. Reach out any time.</p>
+
+    <div class="contact-cards">
+      <a class="contact-card" href="mailto:vasanthabharathi420@gmail.com">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">vasanthabharathi420@gmail.com</span>
+      </a>
+      <a class="contact-card" href="tel:8608981984">
+        <span class="contact-label">Phone</span>
+        <span class="contact-value">86089 81984</span>
+      </a>
+      <div class="contact-card">
+        <span class="contact-label">Location</span>
+        <span class="contact-value">Trichy, Tamil Nadu</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Vasanthabharathi T — compiled 2026. Built with intent, not a template.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
